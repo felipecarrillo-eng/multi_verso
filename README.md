@@ -1,17 +1,63 @@
-# multiverso_explorer
+# Rick & Morty App - UI Mejorada
 
-A new Flutter project.
+## Descripción
 
-## Getting Started
+En este proyecto se realizó la mejora visual de una aplicación Flutter basada en personajes de Rick & Morty.
 
-This project is a starting point for a Flutter application.
+El objetivo fue transformar la interfaz en un diseño más moderno, atractivo y profesional.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Cambios realizados
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Tema oscuro
+
+* Se implementó un diseño en modo oscuro.
+* Fondo negro para toda la aplicación.
+* Colores verdes para dar estilo tipo Rick & Morty.
+
+---
+
+### Tarjetas (Cards)
+
+* Se reemplazó el uso de `ListTile` por `Card`.
+* Se agregaron bordes redondeados.
+* Mejor distribución de la información.
+
+---
+
+### Imágenes
+
+* Se añadieron imágenes de los personajes.
+* Se ajustaron tamaños y bordes para mejor presentación.
+
+---
+
+### Sistema de favoritos
+
+* Se agregó botón de favoritos con icono de corazón.
+* Cambio de color al seleccionar (verde).
+* Interacción básica funcional.
+
+---
+
+### Navegación inferior
+
+* Se implementó `BottomNavigationBar`.
+* Dos secciones:
+
+  * Explorar
+  * Favoritos
+* Estilo oscuro con colores personalizados.
+
+---
+
+## Resultado
+
+La aplicación ahora cuenta con:
+
+* Interfaz moderna
+* Mejor experiencia visual
+* Diseño tipo app profesional
+* Estilo temático de Rick & Morty
+
