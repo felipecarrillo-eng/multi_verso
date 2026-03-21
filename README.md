@@ -58,6 +58,5 @@ La aplicación ahora cuenta con:
 
 * Interfaz moderna
 * Mejor experiencia visual
-* Diseño tipo app profesional
-* Estilo temático de Rick & Morty
+
 
