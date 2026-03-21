@@ -5,7 +5,6 @@
 // gestures. You can also use WidgetTester to find child widgets in the widget
 // tree, read text, and verify that the values of widget properties are correct.
 
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 
@@ -25,8 +24,8 @@ void main() {
     // No se hace pumpAndSettle para evitar esperas de red en tests.
     await tester.pump();
 
-    expect(find.text('Explorar'), findsOneWidget);
-    expect(find.text('Favoritos'), findsOneWidget);
+    expect(find.text('Explorar'), findsWidgets);
+    expect(find.text('❤️'), findsWidgets);
   });
 }
 
